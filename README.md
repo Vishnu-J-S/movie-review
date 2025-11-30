@@ -19,7 +19,3 @@ text
 
 ## ER Diagram
 <img width="1920" height="813" alt="image" src="https://github.com/user-attachments/assets/fc7a02f8-d3f4-4e26-af16-482df1e10a9b" />
-
-
-## API Docs
-http://localhost:8000/api/movies/
